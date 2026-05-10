@@ -1,0 +1,9 @@
+flask
+flask-cors
+yfinance
+pandas
+numpy
+ta
+anthropic
+requests
+python-dotenv
